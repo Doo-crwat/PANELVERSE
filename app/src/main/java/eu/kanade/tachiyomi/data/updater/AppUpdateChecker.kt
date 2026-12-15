@@ -38,9 +38,9 @@ class AppUpdateChecker(
 
 val GITHUB_REPO: String by lazy {
     if (isNightlyBuildType) {
-        "mihonapp/mihon-preview"
+        "Doo-crwat/PANELVERSE"
     } else {
-        "mihonapp/mihon"
+        "Doo-crwat/PANELVERSE"
     }
 }
 
